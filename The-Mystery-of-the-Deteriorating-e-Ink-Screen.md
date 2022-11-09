@@ -17,3 +17,4 @@ So what exactly was the culprit?
 * Is the screen not as durable as the manufacturer claimed?
 * Is it because ESPHome does not send the screen to sleep mode when it is not refreshed, and the high voltage state damaged it?
 * Was it just a defective screen?
+* Or does Waveshare screens just suck?
